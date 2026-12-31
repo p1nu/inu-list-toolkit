@@ -1,7 +1,7 @@
 {
     "name": "Inu List Toolkit",
     "summary": "Column filters, remembered widths and optional row stripes for everyday Odoo lists",
-    "version": "19.0.1.0.0",
+    "version": "18.0.1.0.0",
     "category": "Productivity",
     "author": "Inu Apps",
     "support": "p1nu@outlook.com",
@@ -17,3 +17,4 @@
     "installable": True,
     "application": False,
 }
+
