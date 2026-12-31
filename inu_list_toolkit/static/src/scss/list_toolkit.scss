@@ -1,0 +1,38 @@
+.o_inu_toolbar {
+    display:flex; align-items:center; flex-wrap:wrap; gap:.45rem; position:relative; z-index:calc(var(--o-view-nocontent-zindex, 1) + 1);
+    padding:.4rem .65rem; border-bottom:1px solid var(--border-color, #dee2e6);
+    .o_inu_brand {font-weight:600; color:var(--body-color, inherit);}
+    .o_inu_hint {opacity:.75; font-size:.8rem; flex:1;}
+}
+.o_inu_filter_button {
+    flex:0 0 auto; min-width:20px; min-height:23px; margin-inline-end:1rem; position:relative; z-index:1;
+    color:inherit !important; opacity:.65; text-decoration:none !important;
+    &:hover, &:focus-visible, &.o_inu_active {opacity:1; color:var(--o-brand-primary, #714b67) !important;}
+    &.o_inu_active {background:rgba(113,75,103,.13); border-radius:4px;}
+}
+.o_inu_stripe_on, .o_inu_stripe_off {
+    --bs-table-striped-bg: transparent;
+    --bs-table-striped-color: inherit;
+}
+.o_inu_stripe_off.table-striped > tbody > tr:nth-of-type(odd) > *,
+.o_inu_stripe_off.table-striped > tbody > tr:nth-of-type(even) > * {
+    --bs-table-accent-bg: transparent;
+    --bs-table-bg-type: transparent;
+}
+.o_inu_stripe_on > tbody > tr.o_data_row:nth-of-type(odd) > * {
+    --bs-table-accent-bg: rgba(127,127,127,.07);
+    --bs-table-bg-type: rgba(127,127,127,.07);
+}
+.o_inu_list_dialog {
+    width:420px; max-width:94vw; padding:1.2rem;
+    background:var(--body-bg, #fff); color:var(--body-color, #232323);
+    &::backdrop {background:rgba(0,0,0,.45);}
+    [hidden] {display:none !important;}
+}
+@media(max-width:767px) {
+    .o_inu_hint {display:none;}
+    .o_inu_toolbar .btn {font-size:.75rem;}
+}
+
+
+

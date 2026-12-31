@@ -1,0 +1,9 @@
+Copyright (C) 2026 Inu Apps
+SPDX-License-Identifier: LGPL-3.0-only
+
+Inu List Toolkit is free software licensed under the GNU Lesser General Public
+License, version 3. The full GNU LGPL version 3 and GNU GPL version 3 texts are
+included in LICENSE.
+
+This addon uses Odoo's native web client extension interfaces. Odoo is a
+separate work and is subject to its own license and copyright notices.

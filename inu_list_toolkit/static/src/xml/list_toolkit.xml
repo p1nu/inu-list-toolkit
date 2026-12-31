@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="inu_list_toolkit.ListRenderer" t-inherit="web.ListRenderer" t-inherit-mode="extension">
+    <xpath expr="//table" position="before">
+      <div t-if="this.inuEligible()" class="o_inu_toolbar d-print-none">
+        <span class="o_inu_brand">Inu List Toolkit</span>
+        <span class="o_inu_hint">Filter a column · resize to remember</span>
+        <button t-if="!this.props.list.isGrouped" type="button" class="btn btn-sm btn-outline-secondary" t-on-click.stop="() => this.inuToggleStripe()" title="Toggle row stripes">Row stripes</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" t-on-click.stop="() => this.inuReset()" title="Clear toolkit filters and restore widths/stripes">Reset toolkit</button>
+      </div>
+    </xpath>
+    <xpath expr="//th[@t-att-data-name='column.name']//span[@t-out='column.label' or @t-esc='column.label']" position="after">
+      <button t-if="this.inuSupports(column)" type="button" class="o_inu_filter_button btn btn-link p-0 d-print-none" t-att-data-field="column.name" t-att-aria-label="'Filter '+column.label" t-att-title="'Filter '+column.label" aria-pressed="false"
+        t-on-click.stop.prevent="() => this.inuOpenFilter(column)" t-on-pointerup.stop="(ev) => ev.stopPropagation()" t-on-keydown.stop="(ev) => ev.stopPropagation()">
+        <i class="fa fa-filter" aria-hidden="true"/>
+      </button>
+    </xpath>
+  </t>
+</templates>
+
